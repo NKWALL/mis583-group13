@@ -1,4 +1,4 @@
-# CSE544 Group 13 — MultiCite Source Code
+# MIS583 Group 13 — MultiCite Source Code
 
 Huang Jun Ming and Wang Sin Chun
 
